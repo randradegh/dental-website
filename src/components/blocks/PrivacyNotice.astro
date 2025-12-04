@@ -1,0 +1,44 @@
+---
+interface Props {
+  title: string;
+  content: string;
+}
+
+const { title, content } = Astro.props;
+
+// Convertir markdown básico a HTML (solo para **bold** y saltos de línea)
+const formatContent = (text: string) => {
+  return text
+    .split('\n\n')
+    .map(paragraph => {
+      // Convertir **texto** a <strong>texto</strong>
+      let formatted = paragraph.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+      return `<p>${formatted}</p>`;
+    })
+    .join('');
+};
+---
+
+<section class="py-20 lg:py-32 bg-white min-h-screen">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 mb-4">
+        {title}
+      </h1>
+    </div>
+    <div class="prose prose-lg prose-slate max-w-none">
+      <div class="text-slate-600 leading-relaxed space-y-6" set:html={formatContent(content)} />
+    </div>
+  </div>
+</section>
+
+<style>
+  .prose p {
+    margin-bottom: 1.5rem;
+  }
+  
+  .prose strong {
+    color: #0f172a;
+    font-weight: 600;
+  }
+</style>

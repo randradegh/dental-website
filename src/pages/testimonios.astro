@@ -1,0 +1,39 @@
+---
+import Layout from '../components/layout/Layout.astro';
+import TestimonialsList from '../components/blocks/TestimonialsList.astro';
+import AppointmentCTA from '../components/blocks/AppointmentCTA.astro';
+
+import clinicData from '../../data/clinic.json';
+import testimonialsData from '../../data/testimonials.json';
+
+const clinic = clinicData;
+const testimonials = testimonialsData.testimonials;
+---
+
+<Layout
+  title={`Testimonios - ${clinic.name}`}
+  description="Lee lo que nuestros pacientes dicen sobre nuestros servicios. Testimonios reales de pacientes satisfechos."
+  clinicName={clinic.name}
+>
+  <div class="py-20 lg:py-32 bg-gradient-to-br from-primary-50 via-white to-primary-50 text-center">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 mb-6">
+        Testimonios de <span class="bg-gradient-to-r from-primary-600 to-primary-500 bg-clip-text text-transparent">Nuestros Pacientes</span>
+      </h1>
+      <p class="text-xl sm:text-2xl text-slate-600 leading-relaxed">
+        La confianza de nuestros pacientes es nuestra mayor satisfacción
+      </p>
+    </div>
+  </div>
+
+  <TestimonialsList testimonials={testimonials} />
+
+  <AppointmentCTA
+    whatsappNumber={clinic.contact.whatsapp}
+    whatsappMessage={clinic.contact.whatsappMessage}
+    title="Únete a nuestros pacientes satisfechos"
+    subtitle="Agenda tu cita y experimenta la diferencia"
+  />
+</Layout>
+
+

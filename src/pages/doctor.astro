@@ -1,0 +1,47 @@
+---
+import Layout from '../components/layout/Layout.astro';
+import DoctorProfile from '../components/blocks/DoctorProfile.astro';
+import AppointmentCTA from '../components/blocks/AppointmentCTA.astro';
+
+import clinicData from '../../data/clinic.json';
+import doctorData from '../../data/doctor.json';
+
+const clinic = clinicData;
+const doctor = doctorData;
+---
+
+<Layout
+  title={`El Doctor - ${clinic.name}`}
+  description={`Conoce al ${doctor.name}, ${doctor.specialty}. ${doctor.bio.substring(0, 150)}...`}
+  clinicName={clinic.name}
+>
+  <div class="py-20 lg:py-32 bg-gradient-to-br from-primary-50 via-white to-primary-50 text-center">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 mb-6">
+        El <span class="bg-gradient-to-r from-primary-600 to-primary-500 bg-clip-text text-transparent">Doctor</span>
+      </h1>
+      <p class="text-xl sm:text-2xl text-slate-600 leading-relaxed">
+        Conoce a nuestro profesional y su compromiso con tu salud bucal
+      </p>
+    </div>
+  </div>
+
+  <DoctorProfile
+    name={doctor.name}
+    cedula={doctor.cedula}
+    specialty={doctor.specialty}
+    photo={doctor.photo}
+    bio={doctor.bio}
+    education={doctor.education}
+    experience={doctor.experience}
+  />
+
+  <AppointmentCTA
+    whatsappNumber={clinic.contact.whatsapp}
+    whatsappMessage={clinic.contact.whatsappMessage}
+    title="¿Quieres conocernos en persona?"
+    subtitle="Agenda una consulta y recibe atención personalizada"
+  />
+</Layout>
+
+

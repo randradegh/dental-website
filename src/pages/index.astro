@@ -1,0 +1,59 @@
+---
+import Layout from '../components/layout/Layout.astro';
+import HeroDentist from '../components/blocks/HeroDentist.astro';
+import ServicesGrid from '../components/blocks/ServicesGrid.astro';
+import DoctorProfile from '../components/blocks/DoctorProfile.astro';
+import TestimonialsList from '../components/blocks/TestimonialsList.astro';
+import AppointmentCTA from '../components/blocks/AppointmentCTA.astro';
+import InfoHighlight from '../components/blocks/InfoHighlight.astro';
+
+import clinicData from '../../data/clinic.json';
+import doctorData from '../../data/doctor.json';
+import servicesData from '../../data/services.json';
+import testimonialsData from '../../data/testimonials.json';
+import infoHighlightsData from '../../data/info-highlights.json';
+
+const clinic = clinicData;
+const doctor = doctorData;
+const services = servicesData.services.slice(0, 4); // Mostrar solo 4 servicios en home
+const testimonials = testimonialsData.testimonials.slice(0, 3); // Mostrar solo 3 testimonios en home
+const highlights = infoHighlightsData.highlights;
+---
+
+<Layout 
+  title={`${clinic.name} - Consultorio Dental Profesional`}
+  description="Consultorio dental profesional en México. Ofrecemos servicios de odontología general, ortodoncia, estética dental y más. Agenda tu cita hoy."
+  clinicName={clinic.name}
+>
+  <HeroDentist
+    title={`Bienvenido a ${clinic.name}`}
+    subtitle={`Ubicados en ${clinic.location.city}, estamos comprometidos con tu salud bucal con tecnología de vanguardia y profesionalismo`}
+    ctaText="Agenda tu cita"
+    ctaLink="/agenda"
+    image="/images/doctor_01.png"
+    imageAlt="Consultorio dental profesional"
+  />
+
+  <ServicesGrid services={services} />
+
+  <InfoHighlight items={highlights} />
+
+  <DoctorProfile
+    name={doctor.name}
+    cedula={doctor.cedula}
+    specialty={doctor.specialty}
+    photo={doctor.photo}
+    bio={doctor.bio}
+    education={doctor.education}
+    experience={doctor.experience}
+  />
+
+  <TestimonialsList testimonials={testimonials} />
+
+  <AppointmentCTA
+    whatsappNumber={clinic.contact.whatsapp}
+    whatsappMessage={clinic.contact.whatsappMessage}
+    title="¿Listo para mejorar tu sonrisa?"
+    subtitle="Agenda tu cita hoy y recibe atención profesional de máxima calidad"
+  />
+</Layout>

@@ -1,0 +1,19 @@
+---
+import Layout from '../components/layout/Layout.astro';
+import PrivacyNotice from '../components/blocks/PrivacyNotice.astro';
+
+import clinicData from '../../data/clinic.json';
+import privacyData from '../../data/privacy.json';
+
+const clinic = clinicData;
+const privacy = privacyData;
+---
+
+<Layout
+  title={`Aviso de Privacidad - ${clinic.name}`}
+  description="Aviso de privacidad y protección de datos personales de nuestro consultorio dental."
+  clinicName={clinic.name}
+>
+  <PrivacyNotice title={privacy.title} content={privacy.content} />
+</Layout>
+

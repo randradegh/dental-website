@@ -1,0 +1,70 @@
+---
+interface Props {
+  clinicName?: string;
+}
+
+const { clinicName = "Consultorio Dental" } = Astro.props;
+---
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-lg border-b border-slate-100">
+  <nav class="px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex items-center justify-between h-20">
+      <a href="/" class="text-2xl font-bold bg-gradient-to-r from-primary-500 to-primary-600 bg-clip-text text-transparent hover:from-primary-600 hover:to-primary-700 transition-all duration-300">
+        {clinicName}
+      </a>
+      <button 
+        class="md:hidden flex flex-col gap-1.5 p-2 rounded-lg hover:bg-slate-100 transition-colors" 
+        id="nav-toggle" 
+        aria-label="Toggle menu"
+      >
+        <span class="w-6 h-0.5 bg-slate-700 rounded transition-all"></span>
+        <span class="w-6 h-0.5 bg-slate-700 rounded transition-all"></span>
+        <span class="w-6 h-0.5 bg-slate-700 rounded transition-all"></span>
+      </button>
+      <ul class="hidden md:flex items-center gap-8 list-none m-0 p-0">
+        <li><a href="/" class="text-slate-600 hover:text-primary-500 font-medium transition-colors duration-200 relative group">
+          Inicio
+          <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary-500 transition-all duration-300 group-hover:w-full"></span>
+        </a></li>
+        <li><a href="/servicios" class="text-slate-600 hover:text-primary-500 font-medium transition-colors duration-200 relative group">
+          Servicios
+          <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary-500 transition-all duration-300 group-hover:w-full"></span>
+        </a></li>
+        <li><a href="/doctor" class="text-slate-600 hover:text-primary-500 font-medium transition-colors duration-200 relative group">
+          El Doctor
+          <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary-500 transition-all duration-300 group-hover:w-full"></span>
+        </a></li>
+        <li><a href="/testimonios" class="text-slate-600 hover:text-primary-500 font-medium transition-colors duration-200 relative group">
+          Testimonios
+          <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary-500 transition-all duration-300 group-hover:w-full"></span>
+        </a></li>
+        <li><a href="/agenda" class="bg-gradient-to-r from-primary-500 to-primary-600 text-white px-6 py-2.5 rounded-full font-semibold hover:from-primary-600 hover:to-primary-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+          Agenda tu cita
+        </a></li>
+        <li><a href="/contacto" class="text-slate-600 hover:text-primary-500 font-medium transition-colors duration-200 relative group">
+          Contacto
+          <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary-500 transition-all duration-300 group-hover:w-full"></span>
+        </a></li>
+      </ul>
+    </div>
+    <ul class="hidden md:hidden flex-col gap-4 p-6 bg-white border-t border-slate-100 list-none m-0" id="nav-menu">
+      <li><a href="/" class="text-slate-600 hover:text-primary-500 font-medium block py-2 transition-colors">Inicio</a></li>
+      <li><a href="/servicios" class="text-slate-600 hover:text-primary-500 font-medium block py-2 transition-colors">Servicios</a></li>
+      <li><a href="/doctor" class="text-slate-600 hover:text-primary-500 font-medium block py-2 transition-colors">El Doctor</a></li>
+      <li><a href="/testimonios" class="text-slate-600 hover:text-primary-500 font-medium block py-2 transition-colors">Testimonios</a></li>
+      <li><a href="/agenda" class="bg-gradient-to-r from-primary-500 to-primary-600 text-white px-6 py-2.5 rounded-full font-semibold inline-block text-center hover:from-primary-600 hover:to-primary-700 transition-all duration-300">Agenda tu cita</a></li>
+      <li><a href="/contacto" class="text-slate-600 hover:text-primary-500 font-medium block py-2 transition-colors">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const toggle = document.getElementById('nav-toggle');
+  const menu = document.getElementById('nav-menu');
+
+  if (toggle && menu) {
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  }
+</script>

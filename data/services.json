@@ -1,0 +1,53 @@
+{
+  "services": [
+    {
+      "id": "general",
+      "name": "Odontología General",
+      "icon": "🦷",
+      "description": "Atención integral para mantener tu salud bucal en óptimas condiciones.",
+      "details": "Incluye limpiezas dentales, tratamientos de caries, endodoncias y revisiones periódicas.",
+      "indications": "Recomendado para toda la familia, especialmente para prevención y mantenimiento."
+    },
+    {
+      "id": "ortodoncia",
+      "name": "Ortodoncia",
+      "icon": "😊",
+      "description": "Corrección de la posición de los dientes para una sonrisa perfecta.",
+      "details": "Ofrecemos brackets metálicos, brackets estéticos y alineadores transparentes.",
+      "indications": "Ideal para niños, adolescentes y adultos que buscan mejorar su sonrisa."
+    },
+    {
+      "id": "estetica",
+      "name": "Estética Dental",
+      "icon": "✨",
+      "description": "Transforma tu sonrisa con tratamientos de blanqueamiento y carillas.",
+      "details": "Blanqueamiento dental, carillas de porcelana, diseño de sonrisa y más.",
+      "indications": "Perfecto para quienes desean una sonrisa más brillante y atractiva."
+    },
+    {
+      "id": "pediatria",
+      "name": "Odontopediatría",
+      "icon": "👶",
+      "description": "Atención dental especializada para niños con un ambiente amigable.",
+      "details": "Tratamientos preventivos, selladores, pulpotomías y manejo de conducta.",
+      "indications": "Desde los primeros dientes hasta la adolescencia."
+    },
+    {
+      "id": "urgencias",
+      "name": "Urgencias Dentales",
+      "icon": "🚨",
+      "description": "Atención inmediata para emergencias dentales y dolor agudo.",
+      "details": "Disponibilidad para casos urgentes, extracciones de emergencia y alivio del dolor.",
+      "indications": "Dolor dental intenso, fracturas, pérdida de dientes o infecciones."
+    },
+    {
+      "id": "implantes",
+      "name": "Implantología",
+      "icon": "🦴",
+      "description": "Reemplazo de dientes perdidos con implantes de última generación.",
+      "details": "Implantes dentales, prótesis sobre implantes y rehabilitación oral completa.",
+      "indications": "Para pacientes que han perdido uno o más dientes."
+    }
+  ]
+}
+

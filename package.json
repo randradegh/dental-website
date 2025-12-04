@@ -1,0 +1,46 @@
+{
+  "name": "dental-website",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Plantilla de sitio web profesional para consultorios odontológicos en México, construida con Astro y Tailwind CSS",
+  "keywords": [
+    "astro",
+    "tailwind",
+    "dental",
+    "odontologia",
+    "website",
+    "template",
+    "mexico"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/dental-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/dental-website/issues"
+  },
+  "homepage": "https://github.com/tu-usuario/dental-website#readme",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^4.0.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.0",
+    "@astrojs/tailwind": "^5.1.0",
+    "typescript": "^5.3.0",
+    "tailwindcss": "^3.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "highlights": [
+    {
+      "title": "Prevención es clave",
+      "description": "No es necesario que te duela un diente para acudir al dentista. Las revisiones periódicas previenen problemas mayores.",
+      "icon": "🦷"
+    },
+    {
+      "title": "Salud integral",
+      "description": "Las enfermedades crónicas como la diabetes o la hipertensión mal controladas pueden dañar tu salud dental.",
+      "icon": "❤️"
+    },
+    {
+      "title": "Evita el tabaco",
+      "description": "Fumar conlleva a enfermedades de las encías y el hueso que sostiene tus dientes. Cuida tu salud bucal.",
+      "icon": "🚭"
+    },
+    {
+      "title": "Maneja el estrés",
+      "description": "El estrés produce bruxismo que consiste en apretar y rechinar los dientes de forma inconsciente, provocando desgaste.",
+      "icon": "🧘"
+    }
+  ]
+}
+
+

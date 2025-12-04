@@ -1,0 +1,41 @@
+{
+  "testimonials": [
+    {
+      "name": "María G.",
+      "location": "Col. Roma",
+      "text": "Excelente atención, muy profesional y el consultorio está muy limpio. Me ayudaron con mi tratamiento de ortodoncia y estoy muy contenta con los resultados.",
+      "rating": 5
+    },
+    {
+      "name": "Carlos R.",
+      "location": "Col. Condesa",
+      "text": "Llevo años viniendo aquí y siempre recibo un trato excelente. El Dr. Pérez es muy cuidadoso y explica todo muy bien. Lo recomiendo totalmente.",
+      "rating": 5
+    },
+    {
+      "name": "Ana L.",
+      "location": "Col. Del Valle",
+      "text": "Me hicieron un blanqueamiento dental y quedé encantada. El proceso fue rápido y sin dolor. El personal es muy amable y profesional.",
+      "rating": 5
+    },
+    {
+      "name": "Roberto M.",
+      "location": "Col. Nápoles",
+      "text": "Tuve una urgencia dental y me atendieron el mismo día. Muy agradecido por la rapidez y la calidad del servicio. Definitivamente volveré.",
+      "rating": 5
+    },
+    {
+      "name": "Laura S.",
+      "location": "Col. Polanco",
+      "text": "Llevé a mi hijo de 6 años y fue una experiencia excelente. El doctor tiene mucha paciencia con los niños y mi hijo no tuvo miedo en absoluto.",
+      "rating": 5
+    },
+    {
+      "name": "Miguel H.",
+      "location": "Col. Centro",
+      "text": "Me colocaron un implante y el proceso fue muy profesional. Ahora tengo una sonrisa completa y me siento muy confiado. Gracias por todo.",
+      "rating": 5
+    }
+  ]
+}
+

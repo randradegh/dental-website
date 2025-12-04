@@ -1,0 +1,38 @@
+---
+import Layout from '../components/layout/Layout.astro';
+import ServicesGrid from '../components/blocks/ServicesGrid.astro';
+import AppointmentCTA from '../components/blocks/AppointmentCTA.astro';
+
+import clinicData from '../../data/clinic.json';
+import servicesData from '../../data/services.json';
+
+const clinic = clinicData;
+const services = servicesData.services;
+---
+
+<Layout
+  title={`Servicios - ${clinic.name}`}
+  description="Conoce todos nuestros servicios dentales: odontología general, ortodoncia, estética dental, odontopediatría, urgencias e implantología."
+  clinicName={clinic.name}
+>
+  <div class="py-20 lg:py-32 bg-gradient-to-br from-primary-50 via-white to-primary-50 text-center">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 mb-6">
+        Nuestros <span class="bg-gradient-to-r from-primary-600 to-primary-500 bg-clip-text text-transparent">Servicios</span>
+      </h1>
+      <p class="text-xl sm:text-2xl text-slate-600 leading-relaxed">
+        Ofrecemos una amplia gama de tratamientos dentales para cuidar tu salud bucal y la de tu familia
+      </p>
+    </div>
+  </div>
+
+  <ServicesGrid services={services} showDetails={true} />
+
+  <AppointmentCTA
+    whatsappNumber={clinic.contact.whatsapp}
+    whatsappMessage={clinic.contact.whatsappMessage}
+    title="¿Tienes alguna pregunta sobre nuestros servicios?"
+    subtitle="Contáctanos y te ayudaremos a encontrar el tratamiento ideal para ti"
+  />
+</Layout>
+
