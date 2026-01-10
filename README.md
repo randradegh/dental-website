@@ -114,7 +114,7 @@ Edita `data/doctor.json` con los datos del profesional:
 
 ```json
 {
-  "name": "Dr. José Rámirez",
+  "name": "Dr. Alejandro Jiménez Cobos",
   "cedula": "Cédula Profesional: 12345678",
   "specialty": "Odontología General y Estética",
   "photo": "/images/doctor_02.png",

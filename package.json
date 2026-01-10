@@ -16,12 +16,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tu-usuario/dental-website.git"
+    "url": "https://github.com/randradegh/dental-website.git"
   },
   "bugs": {
-    "url": "https://github.com/tu-usuario/dental-website/issues"
+    "url": "https://github.com/randradegh/dental-website/issues"
   },
-  "homepage": "https://github.com/tu-usuario/dental-website#readme",
+  "homepage": "https://github.com/randradegh/dental-website#readme",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
